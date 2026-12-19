@@ -1,0 +1,8 @@
+@font-face{
+     font-family: "Vazirmatn", sans-serif;
+}
+
+body,
+input,button{
+    font-family:"Vazirmatn", sans-serif ;
+}

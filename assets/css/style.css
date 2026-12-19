@@ -1,0 +1,185 @@
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+    font-family: "Vazirmatn", sans-serif;
+}
+
+
+img,
+svg {
+    max-width: 100%;
+    height: auto;
+}
+
+.marquee {
+    overflow: hidden;
+}
+
+.marquee-content {
+    width: max-content;
+    animation: marquee 20s linear infinite;
+}
+
+.marquee-group {
+    flex-shrink: 0;
+    gap: 40px;
+    padding-left: 40px;
+}
+
+.marquee-item {
+    flex-shrink: 0;
+    gap: 12px;
+}
+
+.marquee-item span {
+    white-space: nowrap;
+}
+
+.marquee-item img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}
+
+@keyframes marquee {
+    to {
+        transform: translateX(50%);
+    }
+}
+
+.bg-header {
+    background-color: white;
+}
+
+.bg-main {
+    background-color: #f1f1f3;
+}
+
+.hero {
+    background: #090979;
+    background: radial-gradient(circle, rgba(9, 9, 121, 1) 1%, rgba(11, 11, 50, 1) 100%);
+    margin: 70px 10px;
+}
+
+.marquee {
+    width: 200px;
+    filter: grayscale(100%);
+    opacity: 0.6;
+}
+
+.p {
+    font-size: 14px;
+}
+
+.p-color {
+    color: #515152;
+    font-size: 13px;
+}
+
+.p-color-part5 {
+    color: #a9a8af;
+    font-size: 13px;
+}
+
+.bg-part5 {
+    background-color: hsl(240deg 1.96% 10%);
+}
+
+.svg {
+    width: 15px;
+}
+
+.bg-color-part5 {
+    background-color: #2c2c2d;
+}
+
+.span {
+    width: 35px;
+    height: 35px;
+}
+
+.span-6 {
+    width: 50px;
+    height: 50px;
+}
+
+.part6 {
+    width: 300px;
+}
+
+.bg-10 {
+    background-color: #0a33ff;
+}
+
+.footer-img {
+    width: 25px;
+}
+
+@media (min-width: 100px) {
+
+    .img-part4,
+    .img-part5 {
+        width: 300px;
+        max-width: 100%;
+    }
+
+    .size {
+        width: 400px;
+        max-width: 100%;
+    }
+
+    .img-part6 {
+        width: 400px;
+        max-width: 100%;
+    }
+
+    .logo-footer,
+    .logo-footer-1 {
+        width: 150px;
+        max-width: 100%;
+    }
+}
+
+@media (min-width: 576px) {
+    .img-part4 {
+        width: 280px;
+    }
+
+    .size {
+        width: 75%;
+    }
+
+    .logo-footer {
+        width: 100px;
+    }
+
+    .logo-footer-1 {
+        width: 150px;
+    }
+
+}
+
+@media (min-width: 768px) {
+    .img-part4 {
+        width: 350px;
+    }
+
+    .img-part5 {
+        width: 500px;
+    }
+
+    .size {
+        width: 65%;
+    }
+
+    .img-part6 {
+        width: 700px;
+    }
+}
+
+@media (min-width:997px) {
+    .size {
+        width: 50%;
+    }
+}
